@@ -1,0 +1,2 @@
+- [Orval hook naming conventions](orval-hooks.md) — query hooks use useList*/useGet*, mutations are export const; id args are number not object
+- [ExamMgr API input shapes](exammgr-api-shapes.md) — non-obvious input type shapes for attendance, assignments, attempt submission
